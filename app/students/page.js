@@ -23,7 +23,7 @@ const StudentsPage = () => {
       if (!response.ok) throw new Error('Failed to fetch students');
       const data = await response.json();
       setStudents(data);
-      message.info('Student data refreshed.');
+      console.log('Student data refreshed.');
     } catch (error) {
       console.error('Fetch Error:', error);
       message.error('Failed to load student data.');
@@ -94,7 +94,7 @@ const StudentsPage = () => {
         open={isModalVisible}
         onCancel={() => setIsModalVisible(false)}
         footer={null}
-        destroyOnClose={true}
+        destroyOnHidden={true}
       >
         <Form
           form={form}

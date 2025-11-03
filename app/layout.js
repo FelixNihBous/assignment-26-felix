@@ -1,6 +1,6 @@
-import './globals.css'; 
+import './globals.css';
 import { AntdRegistry } from '@ant-design/nextjs-registry';
-import { ConfigProvider, theme } from 'antd';
+import { ConfigProvider, theme, App } from 'antd';
 
 export const metadata = {
   title: 'Next.js API & Ant Design Assignment',
@@ -20,7 +20,9 @@ export default function RootLayout({ children }) {
               algorithm: theme.defaultAlgorithm,
             }}
           >
-            {children}
+            <App>
+              {children}
+            </App>
           </ConfigProvider>
         </AntdRegistry>
       </body>
